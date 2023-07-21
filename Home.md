@@ -1,1 +1,1 @@
-Welcome to the projects_publ wiki!
+Projects_publ wiki.
